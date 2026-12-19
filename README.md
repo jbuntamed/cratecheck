@@ -25,7 +25,7 @@ cratecheck /path/to/collection.nml
 Or run without installing by setting the source path:
 
 ```sh
-PYTHONPATH=src python -m cratecheck /path/to/collection.nml
+PYTHONPATH=src python3 -m cratecheck /path/to/collection.nml
 ```
 
 The text report includes track totals, missing metadata counts, BPM range, key counts, and repeated artist/title pairs. To check whether the paths stored in the collection resolve on this computer:
@@ -60,7 +60,7 @@ Use `--limit 20` to cap the number of missing-file and duplicate examples printe
 Run the test suite with the Python standard library from the repository root:
 
 ```sh
-PYTHONPATH=src python -m unittest discover -s tests -v
+PYTHONPATH=src python3 -m unittest discover -s tests -v
 ```
 
 The tests use small synthetic NML fixtures and do not access a personal music library.
